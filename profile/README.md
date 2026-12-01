@@ -1,7 +1,3 @@
-<p align="center">
-	<img src="../assets/xatcap-logo.png" alt="xatcap logo" width="180">
-</p>
-
 # xatcap
 
 > xatcap is a suite of tools that provide the building blocks for creating AI-powered systems and workflows.
